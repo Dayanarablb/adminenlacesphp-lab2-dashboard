@@ -33,6 +33,8 @@ $isAuth = (bool)SessionManager::get('auth', false);
 
             <a href="/products"
                class="<?= navClass('/products', $uri) ?> rounded-md px-3 py-2 text-sm font-medium">Productos</a>
+<a href="/dashboard"
+   class="<?= navClass('/dashboard', $uri) ?> rounded-md px-3 py-2 text-sm font-medium">Dashboard</a>
 
             <?php if ($isAuth): ?>
                 <a href="/logout"

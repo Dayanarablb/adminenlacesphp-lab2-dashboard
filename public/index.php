@@ -42,7 +42,7 @@ if (!$route) {
 // 8) Proteger rutas de productos que modifican datos (según guía)
 //    create/store/edit/update/destroy requieren autenticación
 $protected = [
-    'GET' => ['/products/create', '/products/edit'],
+    'GET' => ['/products/create', '/products/edit', '/dashboard'],
     'POST' => ['/products'],
     'PUT' => ['/products/update'],
     'DELETE' => ['/products/destroy'],

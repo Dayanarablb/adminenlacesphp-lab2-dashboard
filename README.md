@@ -1,1 +1,1 @@
-"# Laboratorio 1 CRUD Productos - AdminEnlacesPHP" 
+"# adminenlacesphp-lab2-dashboard" 

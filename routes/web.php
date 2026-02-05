@@ -10,6 +10,9 @@ return [
 
         // CRUD de Productos (listar y formularios)
         '/products' => 'app/controller/products/index.php',
+
+        // Dashboard de estadísticas (Lab 2)
+        '/dashboard' => 'app/controller/dashboard.php',
         '/products/create' => 'app/controller/products/create.php',
         '/products/edit' => 'app/controller/products/edit.php',
 
